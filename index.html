@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xero Restaurante e Bar</title>
+  <meta name="description" content="Veja o cardápio, encontre o Xero Restaurante e Bar no mapa e consulte o contato.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Xero Restaurante e Bar">
+  <meta property="og:description" content="Cardápio, localização e contato do Xero Restaurante e Bar.">
+  <meta property="og:image" content="img/logo.jpg">
+  <link rel="icon" href="img/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap" id="fontes-web" rel="stylesheet" media="print">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="style.css">
+  <script src="cardapio.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="pedido.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inicio">Ir para o conteúdo</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#inicio" aria-label="Xero Restaurante e Bar">
+        <img data-logo src="img/logo.jpg" width="150" height="150" alt="">
+        <span class="brand-full" data-copy="nome">Xero Restaurante e Bar</span>
+        <span class="brand-short" data-copy="nomeCurto">Xero</span>
+      </a>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#localizacao">Como chegar</a>
+      </nav>
+      <a class="button whatsapp top-contact" data-whatsapp href="#contato">Falar no WhatsApp</a>
+      <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" hidden>Menu</button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero dark" aria-labelledby="titulo">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="titulo" data-copy="nome">Xero Restaurante e Bar</h1>
+          <p data-copy="introducao">Veja o cardápio, encontre o Xero no mapa e tire dúvidas pelo WhatsApp.</p>
+          <div class="actions">
+            <a class="button whatsapp" data-whatsapp href="#contato">Falar no WhatsApp</a>
+            <a class="button outline" href="#cardapio">Ver cardápio</a>
+          </div>
+        </div>
+        <div class="logo-panel">
+          <img data-logo src="img/logo.jpg" width="150" height="150" alt="Logo Xero com uma estrela sobre o nome">
+        </div>
+      </div>
+    </section>
+
+    <div class="fact-strip">
+      <ul class="wrap facts" id="fatos"><li>Restaurante</li><li>Bar</li><li><a href="#localizacao">Localização no mapa</a></li></ul>
+    </div>
+
+    <section class="section wrap split about" aria-labelledby="sobre-titulo">
+      <div data-reveal>
+        <h2 id="sobre-titulo">Sobre o Xero</h2>
+        <p data-copy="sobre">O Xero é um restaurante e bar.</p>
+      </div>
+      <figure class="media" id="foto-casa" data-reveal><figcaption>Foto da casa a incluir</figcaption></figure>
+    </section>
+
+    <section class="section sand" id="cardapio" aria-labelledby="cardapio-titulo">
+      <div class="wrap">
+        <h2 id="cardapio-titulo" data-reveal>Cardápio</h2>
+        <p class="menu-note">Valores e disponibilidade sujeitos a alteração. Confirme pelo WhatsApp.</p>
+        <div class="menu-groups">
+          <section class="menu-group" aria-labelledby="comidas-titulo">
+            <h2 id="comidas-titulo">Comidas</h2>
+            <nav class="menu-categories" aria-label="Categorias de comidas" id="comidas-nav" hidden></nav>
+            <div id="comidas"></div>
+            <a class="button whatsapp" data-whatsapp href="#contato">Perguntar no WhatsApp</a>
+          </section>
+          <section class="menu-group" aria-labelledby="bebidas-titulo">
+            <h2 id="bebidas-titulo">Bebidas</h2>
+            <nav class="menu-categories" aria-label="Categorias de bebidas" id="bebidas-nav" hidden></nav>
+            <div id="bebidas"></div>
+            <a class="button whatsapp" data-whatsapp href="#contato">Perguntar no WhatsApp</a>
+          </section>
+        </div>
+        <noscript><p>Ative o JavaScript para ver o cardápio.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section wrap split" id="localizacao" aria-labelledby="localizacao-titulo">
+      <div data-reveal>
+        <h2 id="localizacao-titulo">Como chegar e quando visitar</h2>
+        <dl class="details">
+          <div><dt>Endereço</dt><dd data-copy="endereco">R. Inácio Cervantes, 333 - 02 - Parque Ipe, São Paulo - SP, 05572-000</dd></div>
+          <div>
+            <dt id="horarios-titulo">Horário de funcionamento</dt>
+            <dd>
+              <dl id="horarios" class="hours-list" aria-labelledby="horarios-titulo"></dl>
+              <p class="hours-note">Sexta e sábado, funcionamos até as 2h da madrugada.</p>
+            </dd>
+          </div>
+          <div><dt>Contato</dt><dd id="contato-local">WhatsApp a confirmar</dd></div>
+        </dl>
+        <a class="button outline" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=-23.590621,-46.7968179" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div class="map" data-reveal>
+        <iframe title="Mapa da localização do Xero Restaurante e Bar" loading="lazy" src="https://maps.google.com/maps?q=-23.590621,-46.7968179&amp;z=17&amp;output=embed"></iframe>
+      </div>
+    </section>
+
+    <section class="section dark" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap split final-call" data-reveal>
+        <div>
+          <h2 id="contato-titulo" data-copy="contatoTitulo">Fale com o Xero</h2>
+          <p data-copy="contatoTexto">Tire suas dúvidas e pergunte o que tem na casa.</p>
+        </div>
+        <div>
+          <a class="button whatsapp" data-whatsapp href="#contato">Falar no WhatsApp</a>
+          <p id="status-whatsapp" class="contact-status" tabindex="-1">Número de WhatsApp a confirmar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span data-copy="nome">Xero Restaurante e Bar</span>
+    <a href="#inicio">Voltar ao início</a>
+  </footer>
+  <a class="button whatsapp floating" data-whatsapp href="#contato">Falar no WhatsApp</a>
+  <div class="order-bar" id="pedido-barra" hidden>
+    <div class="wrap order-bar-inner">
+      <strong id="pedido-resumo"></strong>
+      <button class="button outline" id="pedido-abrir" type="button">Ver pedido</button>
+    </div>
+  </div>
+  <div class="order-sr" id="pedido-live" aria-live="polite" aria-atomic="true"></div>
+  <dialog class="order-dialog" id="pedido-painel" aria-labelledby="pedido-titulo">
+    <div class="order-panel">
+      <header class="order-heading">
+        <h2 id="pedido-titulo">Meu pedido</h2>
+        <button class="button outline" type="button" id="pedido-fechar" autofocus>Fechar</button>
+      </header>
+      <ul class="order-items" id="pedido-itens"></ul>
+      <p id="pedido-vazio" hidden>Seu pedido está vazio.</p>
+      <label for="pedido-nome">Seu nome <span>(opcional)</span></label>
+      <input id="pedido-nome" type="text" autocomplete="name" maxlength="80">
+      <label for="pedido-observacoes">Observações do pedido <span>(opcional)</span></label>
+      <textarea id="pedido-observacoes" maxlength="200" rows="3" aria-describedby="pedido-ajuda"></textarea>
+      <p class="order-help" id="pedido-ajuda">Por exemplo: para retirar, para consumir no local, alguma alergia</p>
+      <p class="order-note">O pedido só é confirmado pelo restaurante no WhatsApp. Valores e disponibilidade podem mudar.</p>
+      <div class="order-alcohol" id="pedido-alcool" hidden>
+        <p class="order-note">Seu pedido tem bebida alcoólica. A venda é proibida para menores de 18 anos. Será pedido um documento com foto na hora do pagamento, no local ou na entrega.</p>
+        <label class="order-age" for="pedido-maioridade"><input id="pedido-maioridade" type="checkbox">Declaro que tenho 18 anos ou mais.</label>
+      </div>
+      <p class="order-note" id="pedido-aviso" role="status" hidden></p>
+      <div class="order-actions">
+        <button class="button whatsapp" id="pedido-enviar" type="button" aria-describedby="pedido-aviso">Enviar pedido no WhatsApp</button>
+        <button class="button outline" id="pedido-limpar" type="button" aria-expanded="false" aria-controls="pedido-confirmacao">Limpar pedido</button>
+      </div>
+      <div class="order-confirm" id="pedido-confirmacao" hidden>
+        <p>Remover todos os itens e apagar as observações?</p>
+        <button class="button outline" id="pedido-cancelar" type="button">Cancelar</button>
+        <button class="button outline" id="pedido-confirmar" type="button">Sim, limpar pedido</button>
+      </div>
+    </div>
+  </dialog>
+
+</body>
+</html>
